@@ -6,7 +6,7 @@
 
 ## Links
 
-- GitHub repository: `ADD_REPOSITORY_URL`
+- GitHub repository: `https://github.com/Pagiloy46/How-Web-Applications-Work`
 - YouTube recording: `https://youtu.be/2pyecRG8YIY`
 - PowerPoint: `presentation_clean.pptx`
 
