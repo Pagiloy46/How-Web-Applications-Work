@@ -22,28 +22,10 @@ After watching the presentation, viewers should be able to:
 6. Outline the browser rendering pipeline from source files to pixels.
 7. Identify basic accessibility, security, and performance practices.
 
-## Contents and timestamps
-
-The timestamps below are a suggested recording outline. Update them to match the final YouTube recording.
-
-| Approx. time | Topic |
-|---|---|
-| 00:00 | Introduction and learning objectives |
-| 02:00 | What is a web application? |
-| 04:00 | Browser, server, URL, HTTP and page loading |
-| 11:00 | HTML: structure, elements, semantics and forms |
-| 18:00 | CSS: selectors, cascade, box model, layout and responsiveness |
-| 25:00 | JavaScript: language basics, DOM, events and asynchronous requests |
-| 32:00 | How HTML, CSS and JavaScript work together |
-| 34:00 | Browser rendering pipeline |
-| 36:00 | Frontend/backend, security, performance and accessibility |
-| 39:00 | Summary and questions |
-
 ## Verification and deployment
 
 Not applicable. No application is deployed. Before submission, verify that:
 - The PowerPoint opens and remains editable.
-- Speaker notes are present on every slide.
 - The recording is at least 40 minutes long.
 - The YouTube recording is accessible to the lecturer (unlisted is acceptable).
 - The GitHub repository is public or otherwise accessible to the lecturer.
